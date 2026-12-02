@@ -381,9 +381,9 @@ dependencies = [
 
 [[package]]
 name = "kaja-callback-macro"
-version = "1.0.2"
+version = "1.1.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "8d8b0c57aae1e1cb6ed7ad4668002943cc46affdb175625e054cc5ff5f3ddc0b"
+checksum = "d0d15e9fa529a397627c197f6e81b98bb49d46354c999e03215bd6bae3368bfc"
 dependencies = [
  "gloo",
  "proc-macro2",
@@ -393,9 +393,9 @@ dependencies = [
 
 [[package]]
 name = "kaja-html-macro"
-version = "1.0.5"
+version = "1.1.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "a5c37d76721e795460d8ba194309f8c989a64a66dc79118de9dccc083e5fe9db"
+checksum = "12a4bb2370b1641375b5fa1d4339c3de130ba4db78197781458742f78ef4acda"
 dependencies = [
  "proc-macro-error",
  "proc-macro2",
@@ -405,9 +405,9 @@ dependencies = [
 
 [[package]]
 name = "kaja-web"
-version = "1.0.3"
+version = "1.1.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "bc3203211c54861fc57d5059ad27498f2fcc420bdde37f20409a01fe4554f4e2"
+checksum = "ac2fb1fd57641b8bef750f115149f088eea92c277d32c069b1b61262eac6d3ed"
 dependencies = [
  "gloo",
  "gloo-console",
@@ -418,6 +418,7 @@ dependencies = [
  "kaja-web-component",
  "serde",
  "serde-wasm-bindgen 0.5.0",
+ "serde_json",
  "wasm-bindgen",
  "wasm-bindgen-futures",
  "web-sys",
@@ -425,9 +426,9 @@ dependencies = [
 
 [[package]]
 name = "kaja-web-component"
-version = "1.0.2"
+version = "1.1.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "9e0eec363e341ba3b7de6f0c56bcb75e79db09bd6cf8b69cf5bf778ab8b4687a"
+checksum = "d54eab661613b6ef4f6fb239064b3960408dee24d59c599869737130d05e91e7"
 dependencies = [
  "gloo",
  "inventory",
@@ -674,12 +675,13 @@ dependencies = [
 
 [[package]]
 name = "tauri-kaja-frontend"
-version = "0.1.0"
+version = "0.2.0"
 dependencies = [
  "gloo",
  "inventory",
  "js-sys",
  "kaja-web",
+ "kaja-web-component",
  "serde",
  "tauri-wasm",
  "wasm-bindgen",
